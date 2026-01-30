@@ -1,0 +1,63 @@
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  padding-top: 120px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Cardio page */
+body.cardio {
+  background-image: url("https://images.unsplash.com/photo-1546484959-fbff8138d5c4?auto=format&fit=crop&w=1600&q=80");
+}
+
+
+
+
+/* Weight training background */
+.weights {
+  background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+}
+
+/* Yoga background */
+.yoga {
+  background-image: url("https://images.unsplash.com/photo-1552058544-f2b08422138a");
+}
+
+/* Personal training background */
+.personal {
+  background-image: url("https://images.unsplash.com/photo-1579758629938-03607ccdbaba");
+}
+
+/* Headings */
+h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px black;
+}
+
+/* Description text */
+p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 6px black;
+}
+
+/* Button */
+.btn {
+  padding: 12px 30px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: darkred;
+}

@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  /* Background image */
+  background-image: url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+h1, p {
+  text-align: center;
+}
+
+h1 {
+  color: #0e0c0c; /* gym red */
+}
+
+.buttons {
+  text-align: center;
+  margin: 20px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+}
+
+.program {
+  text-decoration: none;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 200px;
+  margin: 10px;
+  padding: 15px;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.program:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px black;
+}
+
+.programs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.program {
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 200px;
+  margin: 10px;
+  padding: 15px;
+}
